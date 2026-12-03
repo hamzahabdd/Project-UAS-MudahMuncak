@@ -1,12 +1,8 @@
 :root {
   --bg-page: #f8f9fa;
   --bg-surface: #ffffff;
-  --bg-admin-nav: #9ccbe3;
-  --bg-admin-nav-active: #c88a50;
-  --bg-rules-card: var(--bg-admin-nav-active);
-  --bg-peach-header: #f7be8b;
-  --bg-peach-row: #fbe3cd;
-  --bg-peach-hover: #f6d3b3;
+
+
   --text-main: #111827;
   --text-muted: #4b5563;
   --border-dark: #1f2937;
@@ -18,6 +14,13 @@
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
+
+  --bg-admin-nav: #9ccbe3;
+  --bg-admin-nav-active: #c88a50;
+  --bg-rules-card: var(--bg-admin-nav-active);
+  --bg-peach-header: #f7be8b;
+  --bg-peach-row: #fbe3cd;
+  --bg-peach-hover: #f6d3b3;
 }
 
 *,
