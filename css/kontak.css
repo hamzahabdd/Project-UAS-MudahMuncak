@@ -41,3 +41,43 @@ a {
   width: auto;
   display: block;
 }
+
+.topbar nav {
+  flex: 1;
+  max-width: 720px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px 8px 24px;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #0b5ed7 0%, #6ea8fe 100%);
+  box-shadow: 0 3px 10px rgba(13, 71, 161, 0.15);
+}
+
+.topbar nav ul {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.topbar nav ul a {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 50px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.topbar nav ul a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.topbar nav ul a.active {
+  background-color: #ffffff;
+  color: #0d47a1;
+  font-weight: 600;
+}
