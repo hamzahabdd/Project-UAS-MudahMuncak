@@ -81,3 +81,40 @@ a {
   color: #0d47a1;
   font-weight: 600;
 }
+
+
+.topbar .btn-auth {
+  padding: 6px 22px;
+  border-radius: 50px;
+  background-color: #ffffff;
+  color: #0d47a1;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.topbar .btn-auth:hover {
+  background-color: #f1f5f9;
+}
+
+.topbar .avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.topbar .avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.topbar .avatar.active {
+  filter: drop-shadow(0 3px 6px rgba(13, 71, 161, 0.35));
+  transform: scale(1.06);
+}
