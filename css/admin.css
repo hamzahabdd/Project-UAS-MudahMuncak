@@ -1,0 +1,93 @@
+:root {
+  --bg-page: #eff6ff;
+  --bg-surface: #ffffff;
+  --bg-admin-nav: #0b63b6;
+  --bg-admin-nav-active: #5da7e5;
+  --bg-peach-hover: #e8f4ff;
+  --bg-footer: #bce5ff;
+  --text-main: #234f75;
+  --text-heading: #315f85;
+  --text-on-accent: #ffffff;
+  --border-dark: #0876d1;
+  --border-control: #9ca3af;
+  --border-footer: #9bcff2;
+  --color-approved: #46b932;
+  --color-rejected: #c94646;
+}
+
+body {
+  color: var(--text-main);
+  background-color: var(--bg-page);
+}
+
+header {
+  color: var(--text-on-accent);
+  background-color: var(--bg-admin-nav);
+}
+
+header a {
+  color: var(--text-on-accent);
+}
+
+nav a[aria-current="page"] {
+  background-color: var(--bg-admin-nav-active);
+}
+
+main h1 {
+  color: var(--text-heading);
+}
+
+table {
+  color: var(--text-main);
+  background-color: var(--bg-surface);
+}
+
+thead {
+  color: var(--text-on-accent);
+  background-color: var(--bg-admin-nav-active);
+}
+
+tbody tr:hover {
+  background-color: var(--bg-peach-hover);
+}
+
+button[data-action="view-request"] {
+  color: var(--text-main);
+  background-color: var(--bg-surface);
+  border-color: var(--border-control);
+}
+
+tbody button:nth-child(2),
+form button[type="submit"] {
+  color: var(--text-on-accent);
+  background-color: var(--color-approved);
+  border-color: var(--color-approved);
+}
+
+tbody button:nth-child(3) {
+  color: var(--text-on-accent);
+  background-color: var(--color-rejected);
+  border-color: var(--color-rejected);
+}
+
+dialog {
+  color: var(--text-main);
+  background-color: var(--bg-surface);
+  border-color: var(--border-dark);
+}
+
+dialog header {
+  background-color: var(--bg-admin-nav-active);
+}
+
+dialog button[type="button"] {
+  color: var(--text-main);
+  background-color: var(--bg-peach-hover);
+  border-color: var(--border-footer);
+}
+
+footer {
+  color: var(--text-main);
+  background-color: var(--bg-footer);
+  border-color: var(--border-footer);
+}
