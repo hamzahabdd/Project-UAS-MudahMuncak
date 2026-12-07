@@ -61,5 +61,33 @@ body {
 .nav-links a:hover { background: rgba(255, 255, 255, .15); }
 .nav-links a.active { background: rgba(255, 255, 255, .28); }
 
+.btn-login {
+  padding: 4px 24px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--biru-tua);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, .15);
+  transition: transform .15s;
+}
+.btn-login:hover { transform: scale(1.05); }
 
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: clamp(24px, 6vw, 56px);
+  margin: 48px 0 40px;
+}
+
+.filter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.filter input { position: absolute; opacity: 0; pointer-events: none; }
 
