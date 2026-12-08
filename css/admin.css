@@ -196,3 +196,44 @@ textarea:focus-visible { outline: 2px solid #f59e0b; }
   .admin-profile { display: none; }
   .admin-nav a { padding: 8px 12px; }
 }
+
+.rules-section h1 {
+  margin: 0 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 3px solid #0876d1;
+  color: #315f85;
+  font-size: 38px;
+}
+
+.rules-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rules-card {
+  padding: 22px 32px;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 7px 10px #00000025;
+}
+
+.rules-card h2 {
+  margin: 0 0 4px;
+  color: #0876d1;
+  font-size: 17px;
+}
+
+.rules-card ul {
+  margin: 0;
+  padding-left: 22px;
+  color: #0876d1;
+  font-weight: bold;
+}
+
+.rules-card li { padding-left: 2px; }
+
+@media (max-width: 700px) {
+  .rules-section h1 { font-size: 30px; }
+  .rules-card { padding: 18px 20px; }
+}
