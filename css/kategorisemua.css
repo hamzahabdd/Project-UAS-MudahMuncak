@@ -91,3 +91,37 @@ body {
 
 .filter input { position: absolute; opacity: 0; pointer-events: none; }
 
+.filter-btn {
+  width: 82px;
+  height: 82px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  cursor: pointer;
+  background: #fff;
+  color: var(--biru-tua);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, .15);
+  transition: transform .15s, color .2s, box-shadow .2s;
+}
+
+.filter-btn svg { width: 38px; height: 38px; }
+.filter-btn:hover { transform: translateY(-2px); }
+
+.filter input:checked + .filter-btn {
+  background: linear-gradient(180deg, #1565c8 0%, #4a90e2 55%, #8cc4f5 100%);
+  color: #fff;
+  box-shadow: 0 5px 12px rgba(13, 91, 192, .4);
+}
+.filter input:checked + .filter-btn svg [fill="#fff"] { fill: var(--biru-sedang); }
+
+.filter input:focus-visible + .filter-btn {
+  outline: 3px solid var(--biru-tua);
+  outline-offset: 3px;
+}
+
+.filter-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--biru-tua);
+}
+

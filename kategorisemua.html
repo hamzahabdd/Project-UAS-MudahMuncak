@@ -24,12 +24,32 @@
   </header>
 
   <main>
-    <nav aria-label="Filter Katalog" class="filters>
-      <ul>
-        <nav><a href="kategorisemua.html" aria-current="page">Semua</a></li>
-        <li><a href="kategoriwilayah.html">Wilayah</a></li>
-        <li><a href="kategorikesulitan.html">Kesulitan</a></li>
-      </ul>
+    <div aria-label="Filter Katalog" class="filters>
+        <label class="filter">
+          <input type="radio" name="kategori-filter" value="Semua" checked>
+          <span class="filter-btn>
+          <img src="img/icon-semua.png" alt="Semua">
+          </span>
+          <span>Semua</span>
+        </label>
+
+        <label class="filter">
+          <input type="radio" name="kategori-filter" value="Wilayah" 
+          <span class="filter-btn">
+            <img src="img/icon-wilayah.png" alt="Wilayah">
+          </span>
+          <span>Wilayah</span>
+        </label>
+
+        <label class="filter">
+          <input type="radio" name="kategori-filter" value="Kesulitan">
+          <span class="filter-btn">
+            <img src="img/icon-kesulitan.png" alt="Kesulitan">
+          </span>
+          <span>Kesulitan</span>
+          </label>
+      </div>
+
     </nav>
 
     <section id="semua" aria-labelledby="semua-heading">
