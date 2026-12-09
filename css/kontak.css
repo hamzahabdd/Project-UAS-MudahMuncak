@@ -133,3 +133,23 @@ a {
     max-width: 100%;
   }
 }
+main {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 0 20px;
+  color: #0b53d7;
+}
+
+footer {
+  margin-top: 60px;
+  padding: 32px 20px;
+  text-align: center;
+  color: #ffffff;
+  background: linear-gradient(180deg, #93c5fd 0%, #0b5ed7 100%);
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+}
+footer p {
+  margin: 0;
+  font-weight: 600;
+}
