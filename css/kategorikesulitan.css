@@ -202,7 +202,7 @@ body {
   line-height: 1;
 }
 .level-angka {
-  font-size: clamp(26px, 14.7cqw, 44px);
+  font-size: clamp(26px, 14.7cqw, 1px);
   font-weight: 700;
 }
 .level-satuan {
