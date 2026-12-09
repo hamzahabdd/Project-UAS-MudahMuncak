@@ -215,6 +215,18 @@ ul { list-style: none; }
   background: rgba(0, 0, 0, .25);
 }
 
+.card-info {
+  padding: 14px 14px 16px;
+  text-align: center;
+}
+.card-info h2 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--biru-muda);
+}
+
+
 .img-sumatera   { background-image: url("../img/sumatera.jpg"); }
 .img-jawa       { background-image: url("../img/jawa.jpg"); }
 .img-kalimantan { background-image: url("../img/kalimantan.jpg"); }
@@ -226,4 +238,23 @@ ul { list-style: none; }
   text-align: center;
   color: var(--teks-kecil);
   font-size: 12px;
+}
+
+/* biar responsif */
+@media (max-width: 760px) {
+  .grid { grid-template-columns: repeat(2, 1fr); max-width: 480px; }
+  .card-info h2 { font-size: 20px; }
+}
+
+@media (max-width: 520px) {
+  .header { flex-wrap: wrap; }
+  .brand { order: 1; }
+  .avatar { order: 2; margin-left: auto; }
+  .navbar { order: 3; flex-basis: 100%; }
+  .filter-btn { width: 68px; height: 68px; }
+  .grid { grid-template-columns: 1fr; max-width: 340px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
 }
