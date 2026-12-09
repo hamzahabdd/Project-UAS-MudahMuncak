@@ -59,6 +59,8 @@ header {
     display: flex;
     align-items: center;
     gap: 25px;
+    margin : 0;
+    padding : 0;
 }
 
 .navbar-pill ul li a {
@@ -82,6 +84,25 @@ header {
   text-decoration: none;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
   transition: transform 0.2s ease;
+}
+.btn-login:hover {
+    transform: scale(1.03);
+}
+
+.profile-icon a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background-color: #7ab8f5;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+.profile-icon img {
+    width: 50px;
+    height: 50px;
 }
 
 main {
