@@ -9,6 +9,9 @@ body {
   font-family: 'Poppins', sans-serif;
   color: #111827;
   background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
 a {
@@ -114,6 +117,8 @@ main {
   margin: 40px auto;
   padding: 0 20px;
   color: var(--biru-tua);
+  width: 100%;
+  flex: 1;
 }
 
 footer {
