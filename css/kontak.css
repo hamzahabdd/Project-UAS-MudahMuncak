@@ -31,6 +31,17 @@ header {
   --biru-langit: #9fd3ff;
   --teks-kecil: #8bb6e8;
 }
+.logo-container a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 10px;
+}
+
+.logo-container img {
+    height: 70px;
+    width: auto;
+}
 
 main {
   max-width: 720px;
