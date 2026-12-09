@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
-
+/* Navbar */
 * {
   box-sizing: border-box;
 }
@@ -112,6 +112,8 @@ header {
     height: 50px;
 }
 
+/* Hal konten utamanya */
+
 main {
   max-width: 720px;
   margin: 40px auto;
@@ -120,7 +122,47 @@ main {
   width: 100%;
   flex: 1;
 }
+.icon-kontak {
+  display: block;
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 12px; 
+}
+main h1 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 32px; 
+}
+main p {
+  max-width: 550px;    
+  margin: 0 auto 40px;  
+  text-align: left;     
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+address {
+  font-style: normal;
+}
 
+dt {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+dd {
+  margin-left: 0;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+dd a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
 footer {
   margin-top: 60px;
   padding: 32px 20px;
