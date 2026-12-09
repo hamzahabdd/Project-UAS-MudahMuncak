@@ -1,0 +1,22 @@
+:root {
+  --biru-tua: #0d5bc0;
+  --biru-sedang: #4a90e2;
+  --biru-muda: #5aa6ee;
+  --biru-pucat: #eef5ff;
+  --biru-langit: #9fd3ff;
+  --teks-kecil: #8bb6e8;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #e9eef5;
+  color: var(--biru-tua);
+}
+
+.page {
+  min-height: 100vh;
+  padding: 24px clamp(16px, 4vw, 48px) 60px;
+  background: linear-gradient(180deg, var(--biru-pucat) 0%, #dcecff 45%, var(--biru-langit) 100%);
+}
