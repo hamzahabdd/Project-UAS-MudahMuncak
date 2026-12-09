@@ -26,6 +26,7 @@ header {
     padding: 25px 50px;
     gap: 20px;
 }
+/* Variabel warna */
 :root {
   --biru-tua: #0d5bc0;
   --biru-sedang: #4a90e2;
@@ -48,7 +49,7 @@ header {
 .navbar-pill {
     flex: 1;
     max-width: 1100px;
-    background: linear-gradient(90deg, #0652a8 0%, #3d8ce0 65%, #90c4f8 100%);
+    background: linear-gradient(90deg, var(--biru-tua) 0%, var(--biru-sedang) 65%, var(--biru-muda) 100%);
     border-radius: 50px;
     padding: 8px 12px 8px 35px;
     display: flex;
@@ -83,7 +84,7 @@ header {
 .btn-login {
   display: inline-block;
   background-color: #ffffff;
-  color: #0652a8;
+  color: var(--biru-tua);
   padding: 8px 32px;
   border-radius: 25px;
   font-size: 14px;
@@ -168,7 +169,7 @@ footer {
   padding: 32px 20px;
   text-align: center;
   color: #ffffff;
-  background: linear-gradient(180deg, #93c5fd 0%, #0b5ed7 100%);
+  background: linear-gradient(180deg, var(--biru-langit) 0%, var(--biru-tua) 100%);
   border-top-left-radius: 24px;
   border-top-right-radius: 24px;
 }
