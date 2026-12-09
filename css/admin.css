@@ -11,51 +11,53 @@ a { color: inherit; text-decoration: none; }
 .admin-shell { display: flex; flex-direction: column; min-height: 100vh; }
 
 .admin-header {
-  display: flex; align-items: center; gap: 30px;
-  padding: 20px 4%;
+  display: flex; align-items: center; gap: 20px;
+  padding: 25px 4%;
 }
 
 .admin-brand {
-  display: flex; align-items: center; gap: 8px; flex-shrink: 0;
-  color: #0b63b6; font-size: 12px; font-weight: bold;
+  display: flex; align-items: center; flex-shrink: 0;
 }
 
-.admin-brand span:first-child { font-size: 44px; }
+.admin-brand img { display: block; height: 70px; width: auto; }
 
 .admin-nav {
-  flex: 1; border-radius: 30px;
-  background: linear-gradient(to right, #0b63b6, #8bcdf0);
-  box-shadow: 0 3px 5px #b4c9d9;
+  flex: 1; max-width: 1100px; border-radius: 50px;
+  padding: 8px 12px 8px 35px;
+  display: flex; align-items: center; justify-content: space-between;
+  background: linear-gradient(90deg, #0652a8 0%, #3d8ce0 65%, #90c4f8 100%);
+  box-shadow: 0 4px 12px rgba(6, 82, 168, 0.15);
 }
 
 .admin-nav ul {
-  display: flex; align-items: center; gap: 10px;
-  margin: 0; padding: 8px 16px; list-style: none;
+  display: flex; align-items: center; gap: 25px;
+  margin: 0; padding: 0; list-style: none;
 }
 
-.admin-nav a,
-.admin-account > a {
-  display: block; padding: 8px 18px; border-radius: 25px; font-weight: bold;
+.admin-nav ul a {
+  display: block; padding: 6px 20px; border-radius: 25px;
+  color: #ffffff; font-size: 15px; font-weight: 600;
+  transition: background-color 0.3s ease;
 }
 
-.admin-nav a { color: white; }
-.admin-nav a:hover,
-.admin-nav a[aria-current="page"] { background: #ffffff55; }
+.admin-nav ul a:hover,
+.admin-nav ul a[aria-current="page"] { background: rgba(255, 255, 255, 0.35); }
 
-.admin-account { display: flex; align-items: center; gap: 16px; }
-.admin-account > a {
-  min-width: 90px; color: #0b63b6; background: white; text-align: center;
-  box-shadow: 0 2px 4px #b4c9d9;
+.admin-nav .btn-login {
+  display: block; padding: 8px 32px; border-radius: 25px;
+  color: #0652a8; background: #ffffff; font-size: 14px; font-weight: 700;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
 }
+
+.admin-nav .btn-login:hover { transform: scale(1.03); }
 
 .admin-profile {
-  display: flex; align-items: center; justify-content: center;
-  width: 56px; height: 56px; border-radius: 50%; color: white; background: #0b63b6;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  width: 52px; height: 52px; border-radius: 50%; background: #7ab8f5;
 }
 
-.admin-profile span:first-child,
-.admin-profile svg { width: 36px; height: 36px; }
-.admin-profile span:last-child { display: none; }
+.admin-profile img { width: 28px; height: 28px; }
 
 .admin-main {
   flex: 1; width: 100%; max-width: 1400px; margin: auto;
@@ -185,16 +187,19 @@ textarea:focus-visible { outline: 2px solid #f59e0b; }
 @media (max-width: 700px) {
   .admin-header { flex-wrap: wrap; gap: 12px; padding: 12px 16px; }
   .admin-nav { order: 2; flex-basis: 100%; }
-  .admin-nav ul { justify-content: center; gap: 4px; padding: 6px; }
-  .admin-account { margin-left: auto; gap: 8px; }
-  .admin-profile { width: 44px; height: 44px; }
+  .admin-nav { padding: 6px 8px; }
+  .admin-nav ul { justify-content: center; gap: 4px; }
+  .admin-nav ul a { padding: 8px 12px; }
+  .admin-profile { width: 44px; height: 44px; margin-left: auto; }
   .admin-main { padding: 16px; }
   .request-section h1 { font-size: 30px; }
 }
 
 @media (max-width: 420px) {
   .admin-profile { display: none; }
-  .admin-nav a { padding: 8px 12px; }
+  .admin-nav { padding: 6px; }
+  .admin-nav ul { gap: 0; }
+  .admin-nav ul a { padding: 8px 12px; }
 }
 
 .rules-section h1 {
