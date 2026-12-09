@@ -10,53 +10,111 @@
   <link rel="stylesheet" href="css/kategorikesulitan.css">
 </head>
 <body>
-  <header>
-    <nav aria-label="Navigasi Utama">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="profile.html">Profile</a></li>
-        <li><a href="katalog.html" aria-current="page">Katalog</a></li>
-        <li><a href="kontak.html">Kontak</a></li>
-      </ul>
-    </nav>
+  <body>
+  <div class="page">
 
-    <div aria-label="Akses Akun">
-      <a href="login.html">Sign up</a>
-      <a href="login.html">Log in</a>
-    </div>
-  </header>
+    <header class="header">
+      <a class="brand" href="index.html" aria-label="Mudah Muncak - Beranda">
+        <span class="slot slot--logo" data-placeholder="Upload logo">
+          <img src="assets/logo.png" alt="Mudah Muncak" />
+        </span>
+      </a>
 
-  <main>
-    <nav aria-label="Filter Katalog">
-       <ul>
-        <li><a href="kategorisemua.html" aria-current="page">Semua</a></li>
-        <li><a href="kategoriwilayah.html">Wilayah</a></li>
-        <li><a href="kategorikesulitan.html">Kesulitan</a></li>
-      </ul>
-    </nav>
+      <nav class="navbar" aria-label="Navigasi Utama">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="katalog.html" class="active" aria-current="page">Katalog</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+        <a class="btn-login" href="login.html">Log In</a>
+      </nav>
 
-    <section id="kesulitan" aria-labelledby="kesulitan-heading">
-      <h1 id="kesulitan-heading">Pilih Tingkat kesulitanmu..</h1>
+  
+      <a class="avatar" href="login.html" aria-label="Akun saya">
+        <span class="slot slot--avatar" data-placeholder="Foto">
+          <img src="assets/avatar.png" alt="" />
+        </span>
+      </a>
+    </header>
 
-      <article>
-        <h2>MUDAH</h2>
-        <p><data value="mudah">X-X mdpl</data></p>
-      </article>
+    <main>
+      <nav class="filters" aria-label="Filter Katalog">
+        <!-- TEMPAT UPLOAD: ikon tiap filter (disarankan PNG/SVG satu warna, persegi) -->
+        <a class="filter" href="kategorisemua.html">
+          <span class="filter-btn">
+            <span class="slot" data-placeholder="Ikon"><img src="assets/icon-semua.png" alt="" /></span>
+          </span>
+          <span class="filter-label">Semua</span>
+        </a>
 
-      <article>
-        <h2>SEDANG</h2>
-        <p><data value="sedang">X-X mdpl</data></p>
-      </article>
+        <a class="filter" href="kategoriwilayah.html">
+          <span class="filter-btn">
+            <span class="slot" data-placeholder="Ikon"><img src="assets/icon-wilayah.png" alt="" /></span>
+          </span>
+          <span class="filter-label">Wilayah</span>
+        </a>
 
-      <article>
-        <h2>SULIT</h2>
-        <p><data value="sulit">X-X mdpl</data></p>
-      </article>
-    </section>
-  </main>
+        <a class="filter" href="kategorikesulitan.html" aria-current="page">
+          <span class="filter-btn">
+            <span class="slot" data-placeholder="Ikon"><img src="assets/icon-kesulitan.png" alt="" /></span>
+          </span>
+          <span class="filter-label">Kesulitan</span>
+        </a>
+      </nav>
 
-  <footer>
-    <p><small>&copy; 2026 [Nama Website]. Semua Hak Cipta Dilindungi.</small></p>
-  </footer>
+      <section id="kesulitan" aria-labelledby="kesulitan-heading">
+        <h1 id="kesulitan-heading" class="judul-halaman">Pilih Tingkat Kesulitanmu</h1>
+
+        <div class="level-grid">
+
+          <article class="level level--mudah">
+            <a class="level-link" href="katalog.html?tingkat=mudah">
+              <span class="level-dot" aria-hidden="true"></span>
+              <span class="level-panel">
+                <h2 class="level-nama">MUDAH</h2>
+                <p class="level-range">
+                  <span class="level-angka">X-X</span>
+                  <abbr class="level-satuan" title="meter di atas permukaan laut">mdpl</abbr>
+                </p>
+              </span>
+            </a>
+          </article>
+
+          <article class="level level--sedang">
+            <a class="level-link" href="katalog.html?tingkat=sedang">
+              <span class="level-dot" aria-hidden="true"></span>
+              <span class="level-panel">
+                <h2 class="level-nama">SEDANG</h2>
+                <p class="level-range">
+                  <span class="level-angka">X-X</span>
+                  <abbr class="level-satuan" title="meter di atas permukaan laut">mdpl</abbr>
+                </p>
+              </span>
+            </a>
+          </article>
+
+          <article class="level level--sulit">
+            <a class="level-link" href="katalog.html?tingkat=sulit">
+              <span class="level-dot" aria-hidden="true"></span>
+              <span class="level-panel">
+                <h2 class="level-nama">SULIT</h2>
+                <p class="level-range">
+                  <span class="level-angka">X-X</span>
+                  <abbr class="level-satuan" title="meter di atas permukaan laut">mdpl</abbr>
+                </p>
+              </span>
+            </a>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p><small>&copy; 2026 Mudah Muncak. Semua Hak Cipta Dilindungi.</small></p>
+    </footer>
+  </div>
+
+
 </body>
 </html>
