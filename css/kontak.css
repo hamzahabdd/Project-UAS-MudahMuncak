@@ -113,7 +113,7 @@ main {
   max-width: 720px;
   margin: 40px auto;
   padding: 0 20px;
-  color: #0b53d7;
+  color: var(--biru-tua);
 }
 
 footer {
