@@ -215,3 +215,15 @@ ul { list-style: none; }
   background: rgba(0, 0, 0, .25);
 }
 
+.img-sumatera   { background-image: url("../img/sumatera.jpg"); }
+.img-jawa       { background-image: url("../img/jawa.jpg"); }
+.img-kalimantan { background-image: url("../img/kalimantan.jpg"); }
+.img-sulawesi   { background-image: url("../img/sulawesi.jpg"); }
+.img-papua      { background-image: url("../img/papua.jpg"); }
+
+.footer {
+  margin-top: 48px;
+  text-align: center;
+  color: var(--teks-kecil);
+  font-size: 12px;
+}
