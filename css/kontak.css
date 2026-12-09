@@ -120,6 +120,11 @@ main {
   width: 100%;
   flex: 1;
 }
+.icon-kontak {
+  display: block;
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 12px; }
 
 footer {
   margin-top: 60px;
