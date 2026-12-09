@@ -37,44 +37,29 @@
     </header>
 
     <main>
-      <h1 id="semua-heading" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Semua Gunung</h1>
-
-      <div class="filters" role="radiogroup" aria-label="Filter Katalog">
-        <label class="filter">
-          <input type="radio" name="kategori-filter" value="Semua" checked>
+     <nav class="filters" aria-label="Filter Katalog">
+     <a href="kategorisemua.html" class="filter">
+         <a href="kategorisemua.html" class="filter">
           <span class="filter-btn">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <rect x="3" y="3" width="8" height="8" rx="2"/>
-              <rect x="13" y="3" width="8" height="8" rx="2"/>
-              <rect x="3" y="13" width="8" height="8" rx="2"/>
-              <rect x="13" y="13" width="8" height="8" rx="2"/>
-            </svg>
+            <img src="img/icon-semua.png" alt="">
           </span>
           <span class="filter-label">Semua</span>
-        </label>
+        </a>
 
-        <label class="filter">
-          <input type="radio" name="kategori-filter" value="Wilayah">
+        <a href="kategoriwilayah.html" class="filter" aria-current="page">
           <span class="filter-btn">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z"/>
-              <circle cx="12" cy="9" r="2.6" fill="#fff"/>
-            </svg>
+            <img src="img/icon-wilayah.png" alt="">
           </span>
           <span class="filter-label">Wilayah</span>
-        </label>
+        </a>
 
-        <label class="filter">
-          <input type="radio" name="kategori-filter" value="Kesulitan">
+        <a href="kategorikesulitan.html" class="filter">
           <span class="filter-btn">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M2 20 9 7l4 7 3-4 6 10z"/>
-              <circle cx="17.5" cy="5.5" r="2" fill="#fff"/>
-            </svg>
+            <img src="img/icon-kesulitan.png" alt="">
           </span>
           <span class="filter-label">Kesulitan</span>
-        </label>
-      </div>
+        </a>
+      </nav>
 
       <section id="semua" class="grid" aria-labelledby="semua-heading">
 
