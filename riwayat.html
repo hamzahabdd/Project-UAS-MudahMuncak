@@ -7,22 +7,22 @@
   <link rel="stylesheet" href="css/admin.css" />
 </head>
 <body>
-  <div>
-    <header>
-      <a href="admin.html" aria-label="MudahMuncak - halaman admin">
+  <div class="admin-shell">
+    <header class="admin-header">
+      <a class="admin-brand" href="admin.html" aria-label="MudahMuncak - halaman admin">
         <span aria-hidden="true">▲</span>
         <span>MUDAH<br />MUNCAK</span>
       </a>
-      <nav aria-label="Menu Admin">
+      <nav class="admin-nav" aria-label="Menu Admin">
         <ul>
           <li><a href="admin.html">Menu</a></li>
           <li><a href="riwayat.html" aria-current="page">Riwayat</a></li>
           <li><a href="aturan.html">Aturan</a></li>
         </ul>
       </nav>
-      <div>
+      <div class="admin-account">
         <a href="login.html">Log In</a>
-        <div aria-label="Akun Username">
+        <div class="admin-profile" aria-label="Akun Username">
           <span aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="currentColor">
               <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-4.1 0-7 2.1-7 4.5V21h14v-2.5c0-2.4-2.9-4.5-7-4.5Z"></path>
@@ -33,13 +33,12 @@
       </div>
     </header>
 
-    <main>
-      <section aria-labelledby="riwayat-heading">
+    <main class="admin-main">
+      <section class="history-section" aria-labelledby="riwayat-heading">
         <h1 id="riwayat-heading">Riwayat</h1>
-        <div>
-          <div>
-            <div>
-              <table>
+        <div class="history-layout">
+          <div class="history-table-wrap">
+            <table class="history-table">
                 <thead>
                   <tr>
                     <th scope="col">Foto</th>
@@ -57,7 +56,7 @@
                     <td>Malik Arjayana</td>
                     <td><time datetime="2026-07-06">06/07/2026</time></td>
                     <td>Rinjani</td>
-                    <td>Disetujui</td>
+                    <td><span class="history-status approved">Disetujui</span></td>
                   </tr>
                   <tr>
                     <td><span role="img" aria-label="Foto unggahan belum tersedia">Foto</span></td>
@@ -65,7 +64,7 @@
                     <td>Nadia Putri</td>
                     <td><time datetime="2026-07-05">05/07/2026</time></td>
                     <td>Semeru</td>
-                    <td>Ditolak</td>
+                    <td><span class="history-status rejected">Ditolak</span></td>
                   </tr>
                   <tr>
                     <td><span role="img" aria-label="Foto unggahan belum tersedia">Foto</span></td>
@@ -73,52 +72,46 @@
                     <td>Raka Pratama</td>
                     <td><time datetime="2026-07-04">04/07/2026</time></td>
                     <td>Merbabu</td>
-                    <td>Disetujui</td>
+                    <td><span class="history-status approved">Disetujui</span></td>
                   </tr>
                 </tbody>
-              </table>
-            </div>
+            </table>
           </div>
 
-          <div>
-            <section aria-label="Statistik persetujuan triwulan">
-              <div>
-                <div>
-                  <article>
-                    <h2>Januari - Maret</h2>
-                    <p>Disetujui 98,3% · Ditolak 1,7%</p>
-                  </article>
-                </div>
-                <div>
-                  <article>
-                    <h2>April - Juni</h2>
-                    <p>Disetujui 87,9% · Ditolak 18,1%</p>
-                  </article>
-                </div>
-                <div>
-                  <article>
-                    <h2>Juli - September</h2>
-                    <p>Disetujui 97,7% · Ditolak 2,3%</p>
-                  </article>
-                </div>
-                <div>
-                  <article>
-                    <h2>Oktober - Desember</h2>
-                    <p>Disetujui 76,1% · Ditolak 23,9%</p>
-                  </article>
-                </div>
-              </div>
-              <div aria-label="Keterangan grafik">
-                <p>Disetujui</p>
-                <p>Ditolak</p>
-              </div>
-            </section>
-          </div>
+          <section class="history-stats" aria-label="Statistik persetujuan triwulan">
+            <div class="history-chart-grid">
+              <article class="history-chart-card">
+                <h2>Januari - Maret</h2>
+                <div class="history-chart quarter-one" role="img" aria-label="98,3 persen disetujui, 1,7 persen ditolak"></div>
+                <p>98,3% disetujui · 1,7% ditolak</p>
+              </article>
+              <article class="history-chart-card">
+                <h2>April - Juni</h2>
+                <div class="history-chart quarter-two" role="img" aria-label="87,9 persen disetujui, 18,1 persen ditolak"></div>
+                <p>87,9% disetujui · 18,1% ditolak</p>
+              </article>
+              <article class="history-chart-card">
+                <h2>Juli - September</h2>
+                <div class="history-chart quarter-three" role="img" aria-label="97,7 persen disetujui, 2,3 persen ditolak"></div>
+                <p>97,7% disetujui · 2,3% ditolak</p>
+              </article>
+              <article class="history-chart-card">
+                <h2>Oktober - Desember</h2>
+                <div class="history-chart quarter-four" role="img" aria-label="76,1 persen disetujui, 23,9 persen ditolak"></div>
+                <p>76,1% disetujui · 23,9% ditolak</p>
+              </article>
+            </div>
+            <div class="history-legend" aria-label="Keterangan grafik">
+              <strong>Keterangan</strong>
+              <span><i class="approved-key"></i>Disetujui</span>
+              <span><i class="rejected-key"></i>Ditolak</span>
+            </div>
+          </section>
         </div>
       </section>
     </main>
 
-    <footer>
+    <footer class="admin-footer">
       <p><small>&copy; 2026 MudahMuncak. Semua Hak Cipta Dilindungi.</small></p>
     </footer>
   </div>

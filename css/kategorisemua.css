@@ -125,3 +125,103 @@ body {
   color: var(--biru-tua);
 }
 
+/* Katalognya */
+.grid {
+  max-width: 700px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px 28px;
+}
+
+.card {
+  display: block;
+  background: #fff;
+  border-radius: 22px;
+  text-decoration: none;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, .18);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+/* hover, box membesar sedikit */
+.card:hover,
+.card:focus-visible {
+  transform: scale(1.06);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, .28);
+  z-index: 2;
+  position: relative;
+}
+
+.card-img {
+  position: relative;
+  aspect-ratio: 1 / 0.72;
+  border-radius: 22px;
+  background-color: #8ab6e6;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+/* hover,gambar jd gelap */
+.card-img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0);
+  transition: background .25s ease;
+}
+.card:hover .card-img::after,
+.card:focus-visible .card-img::after {
+  background: rgba(0, 0, 0, .25);
+}
+
+.card-info { padding: 10px 14px 12px; }
+
+.card-info h3 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--biru-muda);
+}
+.card-info h3 .dark { color: var(--biru-tua); }
+
+.lokasi {
+  margin-top: 1px;
+  font-size: 7px;
+  font-weight: 400;
+  color: var(--teks-kecil);
+}
+
+.meta {
+  margin-top: 3px;
+  display: flex;
+  gap: 14px;
+  font-size: 7.5px;
+  font-weight: 600;
+  color: var(--biru-muda);
+}
+
+/* biar responsif */
+@media (max-width: 520px) {
+  .header { flex-wrap: wrap; }
+  .brand { order: 1; }
+  .avatar { order: 2; margin-left: auto; }
+  .navbar { order: 3; flex-basis: 100%; }
+  .filter-btn { width: 68px; height: 68px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+
+/* katalogny responsif*/
+@media (max-width: 760px) {
+  .grid { grid-template-columns: repeat(2, 1fr); max-width: 480px; }
+  .card-info h3 { font-size: 16px; }
+  .lokasi { font-size: 9px; }
+  .meta { font-size: 10px; }
+}
+
+@media (max-width: 520px) {
+  .grid { grid-template-columns: 1fr; max-width: 340px; }
+}

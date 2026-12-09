@@ -7,22 +7,22 @@
   <link rel="stylesheet" href="css/admin.css" />
 </head>
 <body>
-  <div>
-    <header>
-      <a href="admin.html" aria-label="MudahMuncak - halaman admin">
+  <div class="admin-shell">
+    <header class="admin-header">
+      <a class="admin-brand" href="admin.html" aria-label="MudahMuncak - halaman admin">
         <span aria-hidden="true">▲</span>
         <span>MUDAH<br />MUNCAK</span>
       </a>
-      <nav aria-label="Menu Admin">
+      <nav class="admin-nav" aria-label="Menu Admin">
         <ul>
           <li><a href="admin.html">Menu</a></li>
           <li><a href="riwayat.html">Riwayat</a></li>
           <li><a href="aturan.html" aria-current="page">Aturan</a></li>
         </ul>
       </nav>
-      <div>
+      <div class="admin-account">
         <a href="login.html">Log In</a>
-        <div aria-label="Akun Username">
+        <div class="admin-profile" aria-label="Akun Username">
           <span aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="currentColor">
               <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-4.1 0-7 2.1-7 4.5V21h14v-2.5c0-2.4-2.9-4.5-7-4.5Z"></path>
@@ -33,11 +33,11 @@
       </div>
     </header>
 
-    <main>
-      <section aria-labelledby="aturan-heading">
+    <main class="admin-main">
+      <section class="rules-section" aria-labelledby="aturan-heading">
         <h1 id="aturan-heading">Aturan &amp; Batasan</h1>
-        <div>
-          <section aria-labelledby="aturan-patuh-heading">
+        <div class="rules-cards">
+          <section class="rules-card" aria-labelledby="aturan-patuh-heading">
             <h2 id="aturan-patuh-heading">Aturan yang harus dipatuhi</h2>
             <ul>
               <li>Mengelola dan memverifikasi data sesuai tugas yang diberikan.</li>
@@ -48,7 +48,7 @@
               <li>Melakukan persetujuan atau penolakan dengan akun masing-masing agar tercatat dalam riwayat aktivitas sistem.</li>
             </ul>
           </section>
-          <section aria-labelledby="batasan-heading">
+          <section class="rules-card" aria-labelledby="batasan-heading">
             <h2 id="batasan-heading">Batasan</h2>
             <ul>
               <li>Dilarang menyebarkan, menyalin, mengunduh, atau memotret data sensitif pengguna.</li>
@@ -62,7 +62,7 @@
       </section>
     </main>
 
-    <footer>
+    <footer class="admin-footer">
       <p><small>&copy; 2026 MudahMuncak. Semua Hak Cipta Dilindungi.</small></p>
     </footer>
   </div>
