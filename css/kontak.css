@@ -23,6 +23,14 @@ header {
     padding: 25px 50px;
     gap: 20px;
 }
+:root {
+  --biru-tua: #0d5bc0;
+  --biru-sedang: #4a90e2;
+  --biru-muda: #5aa6ee;
+  --biru-pucat: #eef5ff;
+  --biru-langit: #9fd3ff;
+  --teks-kecil: #8bb6e8;
+}
 
 main {
   max-width: 720px;
