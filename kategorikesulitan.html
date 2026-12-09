@@ -1,17 +1,19 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
- <meta charset="UTF-8" />
+  <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Katalog Gunung - Kesulitan</title>
+  <title>Katalog Gunung - Semua</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/kategorikesulitan.css">
+  <link rel="stylesheet" href="css/kategorisemua.css">
 </head>
+
+
+
 <body>
-  <body>
-    <header>
+  <header>
         <div class="logo-container">
             <a href="#">
                 <img src="Asset/logomudahmuncak.png" alt="Logo Mudah Muncak">
@@ -33,32 +35,34 @@
             </a>
         </div>
     </header>
-  <div class="page">
-
+    
+ <div class="page">
     <main>
-      <nav class="filters" aria-label="Filter Katalog">
-        <!-- TEMPAT UPLOAD: ikon tiap filter (disarankan PNG/SVG satu warna, persegi) -->
-        <a class="filter" href="kategorisemua.html">
+     <nav class="filters" aria-label="Filter Katalog">
+     <a href="kategorisemua.html" class="filter">
+         <a href="kategorisemua.html" class="filter">
           <span class="filter-btn">
-            <span class="slot" data-placeholder="Ikon"><img src="assets/icon-semua.png" alt="" /></span>
+            <img src="img/icon-semua.png" alt="">
           </span>
           <span class="filter-label">Semua</span>
         </a>
 
-        <a class="filter" href="kategoriwilayah.html">
+        <a href="kategoriwilayah.html" class="filter" aria-current="page">
           <span class="filter-btn">
-            <span class="slot" data-placeholder="Ikon"><img src="assets/icon-wilayah.png" alt="" /></span>
+            <img src="img/icon-wilayah.png" alt="">
           </span>
           <span class="filter-label">Wilayah</span>
         </a>
 
-        <a class="filter" href="kategorikesulitan.html" aria-current="page">
+        <a href="kategorikesulitan.html" class="filter">
           <span class="filter-btn">
-            <span class="slot" data-placeholder="Ikon"><img src="assets/icon-kesulitan.png" alt="" /></span>
+            <img src="img/icon-kesulitan.png" alt="">
           </span>
           <span class="filter-label">Kesulitan</span>
         </a>
       </nav>
+  </main> </div>
+
 
       <section id="kesulitan" aria-labelledby="kesulitan-heading">
         <h1 id="kesulitan-heading" class="judul-halaman">Pilih Tingkat Kesulitanmu</h1>
