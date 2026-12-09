@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Katalog Gunung - Semua</title>
+  <title>Katalog Gunung - Kesulitan</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/kategorisemua.css">
+  <link rel="stylesheet" href="css/kategorikesulitan.css">
 </head>
 
 
@@ -22,9 +22,9 @@
 
         <nav class="navbar-pill">
             <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#" class="active">Katalog</a></li>
-                <li><a href="#">Kontak</a></li>
+                <li><a href="beranda.html">Home</a></li>
+                <li><a href="katalog.html" class="active">Katalog</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
             </ul>
             <button type="button" class="btn-login">Log In</button>
         </nav>
@@ -39,7 +39,6 @@
  <div class="page">
     <main>
      <nav class="filters" aria-label="Filter Katalog">
-     <a href="kategorisemua.html" class="filter">
          <a href="kategorisemua.html" class="filter">
           <span class="filter-btn">
             <img src="img/icon-semua.png" alt="">
@@ -61,21 +60,20 @@
           <span class="filter-label">Kesulitan</span>
         </a>
       </nav>
-  </main> </div>
+  
 
 
-      <section id="kesulitan" aria-labelledby="kesulitan-heading">
+<section id="kesulitan" aria-labelledby="kesulitan-heading">
         <h1 id="kesulitan-heading" class="judul-halaman">Pilih Tingkat Kesulitanmu</h1>
 
         <div class="level-grid">
-
           <article class="level level--mudah">
             <a class="level-link" href="katalog.html?tingkat=mudah">
               <span class="level-dot" aria-hidden="true"></span>
               <span class="level-panel">
                 <h2 class="level-nama">MUDAH</h2>
                 <p class="level-range">
-                  <span class="level-angka">>1000</span>
+                  <span class="level-angka">&lt;2000</span>
                   <abbr class="level-satuan" title="meter di atas permukaan laut">mdpl</abbr>
                 </p>
               </span>
@@ -88,7 +86,7 @@
               <span class="level-panel">
                 <h2 class="level-nama">SEDANG</h2>
                 <p class="level-range">
-                  <span class="level-angka">>2000</span>
+                  <span class="level-angka">2000-3000</span>
                   <abbr class="level-satuan" title="meter di atas permukaan laut">mdpl</abbr>
                 </p>
               </span>
@@ -101,13 +99,12 @@
               <span class="level-panel">
                 <h2 class="level-nama">SULIT</h2>
                 <p class="level-range">
-                  <span class="level-angka">>3000</span>
+                  <span class="level-angka">&gt;3000</span>
                   <abbr class="level-satuan" title="meter di atas permukaan laut">mdpl</abbr>
                 </p>
               </span>
             </a>
           </article>
-
         </div>
       </section>
     </main>
