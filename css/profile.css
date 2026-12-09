@@ -34,6 +34,9 @@ header {
   --biru-pucat: #eef5ff;
   --biru-langit: #9fd3ff;
   --teks-kecil: #8bb6e8;
+  --putih: #ffffff;
+  --teks-gelap: #111827;
+  --abu-border: #d1d5db;
 }
 .logo-container a {
     display: flex;
