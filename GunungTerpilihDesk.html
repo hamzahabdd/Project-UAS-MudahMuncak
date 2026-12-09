@@ -5,41 +5,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gunung Gede - Mudah Muncak</title>
+    <link rel="stylesheet" href="css/GunungTerpilihDesk.css">
 </head>
 
 <body>
 
-    <!-- Bagian Header / Navigasi Utama -->
     <header>
-        <div>
+        <div class="logo-container">
             <a href="#">
-                <img src="logo-mudah-muncak.png" alt="Logo Mudah Muncak">
-                <span>MUDAH MUNCAK</span>
+                <img src="Asset/logomudahmuncak.png" alt="Logo Mudah Muncak">
             </a>
         </div>
 
-        <nav>
+        <nav class="navbar-pill">
             <ul>
                 <li><a href="#">Home</a></li>
-                <li><a href="#">Katalog</a></li>
+                <li><a href="#" class="active">Katalog</a></li>
                 <li><a href="#">Kontak</a></li>
             </ul>
-            <button type="button">Log In</button>
+            <button type="button" class="btn-login">Log In</button>
         </nav>
 
-        <div>
+        <div class="profile-icon">
             <a href="#" aria-label="Profil Pengguna">
-                <img src="icon-profil.png" alt="Ikon Profil">
+                <img src="Asset/profile.png" alt="Profil">
             </a>
         </div>
     </header>
 
-    <!-- Bagian Konten Utama -->
+
     <main>
-        <!-- Navigasi Tab Sub-menu -->
-        <nav aria-label="Menu Detail Gunung">
+   
+        <nav class="sub-nav" aria-label="Menu Detail Gunung">
             <ul>
-                <li><a href="#deskripsi">DESKRIPSI</a></li>
+                <li><a href="#deskripsi" class="active">DESKRIPSI</a></li>
                 <li><a href="#foto">FOTO</a></li>
                 <li><a href="#rute">RUTE</a></li>
                 <li><a href="#pos-pendakian">POS PENDAKIAN</a></li>
@@ -48,8 +47,8 @@
             </ul>
         </nav>
 
-        <!-- Bagian Deskripsi -->
-        <section id="deskripsi">
+
+        <section id="deskripsi" class="content-section">
             <h1>Gunung Gede</h1>
             <p>
                 Gunung Gede merupakan salah satu destinasi pendakian gunung berapi stratovolcano berstatus aktif yang
@@ -59,17 +58,21 @@
             </p>
         </section>
 
-        <!-- Bagian Galeri / Slider Foto -->
-        <section aria-label="Galeri Foto Gunung Gede">
-            <button type="button" aria-label="Foto Sebelumnya">&lt;</button>
 
-            <div>
-                <img src="gambar-placeholder-kiri.jpg" alt="Foto Gunung Gede 1">
-                <img src="gunung-gede-utama.jpg" alt="Pemandangan Sunrise di Gunung Gede">
-                <img src="gambar-placeholder-kanan.jpg" alt="Foto Gunung Gede 3">
+        <section class="gallery-section" aria-label="Galeri Foto Gunung Gede">
+            <button type="button" class="slider-btn prev-btn" aria-label="Foto Sebelumnya">&#10094;</button>
+
+            <div class="gallery-track">
+                <div class="gallery-card placeholder"></div>
+
+                <div class="gallery-card">
+                    <img src="gunung-gede-utama.jpg" alt="Pemandangan Sunrise di Gunung Gede">
+                </div>
+
+                <div class="gallery-card placeholder"></div>
             </div>
 
-            <button type="button" aria-label="Foto Selanjutnya">&gt;</button>
+            <button type="button" class="slider-btn next-btn" aria-label="Foto Selanjutnya">&#10095;</button>
         </section>
     </main>
 

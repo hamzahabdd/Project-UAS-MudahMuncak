@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #1e1e1e;
+    overflow-x: hidden; 
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 50px;
+    gap: 20px;
+}
+
+.logo-container a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 10px;
+}
+
+.logo-container img {
+    height: 40px;
+    width: auto;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    color: #0b5cb5;
+    font-weight: 800;
+    font-size: 13px;
+    line-height: 1.2;
+}
+
+.logo-text span:last-child {
+    border-bottom: 2px solid #0b5cb5;
+    padding-bottom: 2px;
+}
+
+.navbar-pill {
+    flex: 1;
+    max-width: 850px;
+    background: linear-gradient(90deg, #0652a8 0%, #3d8ce0 65%, #90c4f8 100%);
+    border-radius: 50px;
+    padding: 8px 12px 8px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 12px rgba(6, 82, 168, 0.15);
+}
+
+.navbar-pill ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar-pill ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 6px 20px;
+    border-radius: 25px;
+    transition: background-color 0.3s ease;
+}
+
+.navbar-pill ul li a.active,
+.navbar-pill ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+/* Tombol Log In Putih */
+.btn-login {
+    background-color: #ffffff;
+    color: #0652a8;
+    border: none;
+    padding: 8px 32px;
+    border-radius: 25px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.btn-login:hover {
+    transform: scale(1.03);
+}
+
+.profile-icon a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background-color: #7ab8f5;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+.profile-icon img {
+    width: 28px;
+    height: 28px;
+}
+
+.sub-nav {
+    margin-top: 15px;
+    margin-bottom: 45px;
+}
+
+.sub-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.sub-nav ul li a {
+    text-decoration: none;
+    color: #1565c0;
+    font-size: 14px;
+    font-weight: 500;
+    padding-bottom: 6px;
+    letter-spacing: 0.5px;
+    transition: border-color 0.2s;
+}
+
+.sub-nav ul li a.active {
+    border-bottom: 2px solid #1565c0;
+    font-weight: 600;
+}
+
+.content-section {
+    max-width: 960px;
+    margin: 0 auto 55px auto;
+    padding: 0 20px;
+}
+
+.content-section h1 {
+    font-size: 56px;
+    font-weight: 800;
+    color: #216bc4;
+    margin-bottom: 16px;
+    letter-spacing: -1px;
+}
+
+.content-section p {
+    font-size: 16px;
+    line-height: 1.65;
+    color: #222222;
+    font-weight: 500;
+    max-width: 880px;
+}
+
+.gallery-section {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 60px;
+}
+
+.gallery-track {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    width: 115%; 
+}
+
+.gallery-card {
+    flex: 0 0 380px;
+    height: 220px;
+    border-radius: 24px;
+    overflow: hidden;
+    background-color: #d6d6d6; 
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-card.placeholder {
+    background-color: #d8d8d8;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 42%;
+    transform: translateY(-50%);
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.35);
+    border: 1.5px solid #888888;
+    color: #666666;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(4px);
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.slider-btn:hover {
+    background-color: #ffffff;
+    color: #0652a8;
+    border-color: #0652a8;
+}
+
+.prev-btn {
+    left: 60px;
+}
+
+.next-btn {
+    right: 60px;
+}
