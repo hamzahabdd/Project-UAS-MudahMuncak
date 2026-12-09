@@ -1,3 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #ffffff 0%, #ffffff 42%, #cbe6ff 85%, #add7ff 100%);
+    color: #1e1e1e;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 50px;
+    gap: 20px;
+}
+
+.logo-container a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 10px;
+}
+
+.logo-container img {
+    height: 70px;
+    width: auto;
+}
+
+.navbar-pill {
+    flex: 1;
+    max-width: 1100px;
+    background: linear-gradient(90deg, #0652a8 0%, #3d8ce0 65%, #90c4f8 100%);
+    border-radius: 50px;
+    padding: 8px 12px 8px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 12px rgba(6, 82, 168, 0.15);
+}
+
+.navbar-pill ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar-pill ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 6px 20px;
+    border-radius: 25px;
+    transition: background-color 0.3s ease;
+}
+
+.navbar-pill ul li a.active,
+.navbar-pill ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+.btn-login {
+    background-color: #ffffff;
+    color: #0652a8;
+    border: none;
+    padding: 8px 32px;
+    border-radius: 25px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.btn-login:hover {
+    transform: scale(1.03);
+}
+
+.profile-icon a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background-color: #7ab8f5;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+.profile-icon img {
+    width: 28px;
+    height: 28px;
+}
 /* kategoriwilayah */
 :root {
   --biru-tua: #0d5bc0;
@@ -34,85 +136,6 @@ ul { list-style: none; }
   background: linear-gradient(180deg, var(--biru-pucat) 0%, #dcecff 45%, var(--biru-langit) 100%);
 }
 
-/* navbar */
-.header {
-  max-width: 1100px;
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  text-decoration: none;
-  color: var(--biru-tua);
-}
-.brand-logo { width: 48px; height: 42px; object-fit: contain; }
-.brand-text {
-  font-size: 10px;
-  font-weight: 600;
-  line-height: 1.3;
-  letter-spacing: .3px;
-}
-.brand-text u { text-underline-offset: 2px; }
-
-.navbar {
-  flex: 1;
-  height: 42px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 12px 0 14px;
-  border-radius: 999px;
-  background: linear-gradient(90deg, #0d5bc0 0%, #3d86d8 55%, #9fd0f7 100%);
-  box-shadow: 0 3px 8px rgba(13, 91, 192, .25);
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-.nav-links a {
-  display: block;
-  padding: 5px 18px;
-  border-radius: 999px;
-  color: #fff;
-  font-size: 13px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background .2s;
-}
-.nav-links a:hover { background: rgba(255, 255, 255, .15); }
-.nav-links a.active { background: rgba(255, 255, 255, .28); }
-
-.btn-login {
-  padding: 4px 24px;
-  border-radius: 999px;
-  background: #fff;
-  color: var(--biru-tua);
-  font-size: 13px;
-  font-weight: 600;
-  text-decoration: none;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, .15);
-  transition: transform .15s;
-}
-.btn-login:hover { transform: scale(1.05); }
-
-.avatar {
-  width: 46px;
-  height: 46px;
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--biru-tua);
-  box-shadow: 0 3px 6px rgba(0, 0, 0, .25);
-}
-.avatar img { width: 26px; height: 26px; object-fit: contain; }
 
 /* filter*/
 .filters {
