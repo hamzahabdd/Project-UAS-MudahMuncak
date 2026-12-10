@@ -1,17 +1,22 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
-
+/* Navbar */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
 }
 
 body {
-    min-height: 100vh;
-    background: linear-gradient(180deg, #ffffff 0%, #ffffff 42%, #cbe6ff 85%, #add7ff 100%);
-    color: #1e1e1e;
-    overflow-x: hidden;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #111827;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
 }
 
 header {
@@ -21,7 +26,15 @@ header {
     padding: 25px 50px;
     gap: 20px;
 }
-
+/* Variabel warna */
+:root {
+  --biru-tua: #0d5bc0;
+  --biru-sedang: #4a90e2;
+  --biru-muda: #5aa6ee;
+  --biru-pucat: #eef5ff;
+  --biru-langit: #9fd3ff;
+  --teks-kecil: #8bb6e8;
+}
 .logo-container a {
     display: flex;
     align-items: center;
@@ -33,11 +46,10 @@ header {
     height: 70px;
     width: auto;
 }
-
 .navbar-pill {
     flex: 1;
     max-width: 1100px;
-    background: linear-gradient(90deg, #0652a8 0%, #3d8ce0 65%, #90c4f8 100%);
+    background: linear-gradient(90deg, var(--biru-tua) 0%, var(--biru-sedang) 65%, var(--biru-muda) 100%);
     border-radius: 50px;
     padding: 8px 12px 8px 35px;
     display: flex;
@@ -51,6 +63,8 @@ header {
     display: flex;
     align-items: center;
     gap: 25px;
+    margin : 0;
+    padding : 0;
 }
 
 .navbar-pill ul li a {
@@ -62,25 +76,23 @@ header {
     border-radius: 25px;
     transition: background-color 0.3s ease;
 }
-
 .navbar-pill ul li a.active,
 .navbar-pill ul li a:hover {
     background-color: rgba(255, 255, 255, 0.35);
 }
 
 .btn-login {
-    background-color: #ffffff;
-    color: #0652a8;
-    border: none;
-    padding: 8px 32px;
-    border-radius: 25px;
-    font-weight: 700;
-    font-size: 14px;
-    cursor: pointer;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-    transition: transform 0.2s ease;
+  display: inline-block;
+  background-color: #ffffff;
+  color: var(--biru-tua);
+  padding: 8px 32px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
 }
-
 .btn-login:hover {
     transform: scale(1.03);
 }
@@ -97,9 +109,10 @@ header {
 }
 
 .profile-icon img {
-    width: 28px;
-    height: 28px;
+    width: 50px;
+    height: 50px;
 }
+
 /* kategoriwilayah */
 :root {
   --biru-tua: #0d5bc0;
@@ -275,4 +288,9 @@ ul { list-style: none; }
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
 }

@@ -177,3 +177,8 @@ footer p {
   margin: 0;
   font-weight: 600;
 }
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
+}

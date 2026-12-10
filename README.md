@@ -96,11 +96,11 @@ Ganti URL di atas dengan URL GitHub repositori Anda.
 ### 2. Jalankan melalui VS Code
 
 1. Buka folder `Project-UAS-MudahMuncak`.
-2. Buka file `beranda.html`.
+2. Buka file `index.html`.
 3. Jalankan menggunakan ekstensi **Live Server**, atau klik kanan pada
-   `beranda.html` lalu pilih **Open with Live Server**.
+   `index.html` lalu pilih **Open with Live Server**.
 
-Alternatifnya, buka `beranda.html` langsung melalui browser.
+Alternatifnya, buka `index.html` langsung melalui browser.
 
 ---
 

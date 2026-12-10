@@ -19,12 +19,13 @@
 }
 
 body {
-  min-height: 100vh;
-  background: linear-gradient(180deg, #ffffff 0%, #f3f8ff 55%, #cbe6ff 100%);
-  color: var(--teks-gelap);
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #111827;
+  background-color: #ffffff;
   display: flex;
   flex-direction: column;
-  overflow-x: hidden;
+  min-height: 100vh;
 }
 
 a {
@@ -33,109 +34,97 @@ a {
 }
 
 header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 25px 50px;
-  gap: 20px;
-  background-color: var(--putih);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 50px;
+    gap: 20px;
 }
-
-.logo-container {
-  display: flex;
-  align-items: center;
-  gap: 10px;
+/* Variabel warna */
+:root {
+  --biru-tua: #0d5bc0;
+  --biru-sedang: #4a90e2;
+  --biru-muda: #5aa6ee;
+  --biru-pucat: #eef5ff;
+  --biru-langit: #9fd3ff;
+  --teks-kecil: #8bb6e8;
+}
+.logo-container a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 10px;
 }
 
 .logo-container img {
-  height: 70px;
-  width: auto;
-  display: block;
+    height: 70px;
+    width: auto;
 }
-
 .navbar-pill {
-  flex: 1;
-  max-width: 1100px;
-  background: linear-gradient(90deg, #0652a8 0%, #3d8ce0 65%, #90c4f8 100%);
-  border-radius: 50px;
-  padding: 8px 12px 8px 35px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  box-shadow: 0 4px 12px rgba(6, 82, 168, 0.15);
+    flex: 1;
+    max-width: 1100px;
+    background: linear-gradient(90deg, var(--biru-tua) 0%, var(--biru-sedang) 65%, var(--biru-muda) 100%);
+    border-radius: 50px;
+    padding: 8px 12px 8px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 12px rgba(6, 82, 168, 0.15);
 }
 
 .navbar-pill ul {
-  list-style: none;
-  display: flex;
-  align-items: center;
-  gap: 25px;
-  margin: 0;
-  padding: 0;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin : 0;
+    padding : 0;
 }
 
 .navbar-pill ul li a {
-  text-decoration: none;
-  color: #ffffff;
-  font-weight: 600;
-  font-size: 15px;
-  padding: 6px 20px;
-  border-radius: 25px;
-  transition: background-color 0.3s ease;
-  display: block;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 6px 20px;
+    border-radius: 25px;
+    transition: background-color 0.3s ease;
 }
-
 .navbar-pill ul li a.active,
 .navbar-pill ul li a:hover {
-  background-color: rgba(255, 255, 255, 0.35);
+    background-color: rgba(255, 255, 255, 0.35);
 }
 
 .btn-login {
   display: inline-block;
   background-color: #ffffff;
-  color: #0652a8;
-  border: none;
+  color: var(--biru-tua);
   padding: 8px 32px;
   border-radius: 25px;
-  font-weight: 700;
   font-size: 14px;
-  cursor: pointer;
+  font-weight: 700;
+  text-decoration: none;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
   transition: transform 0.2s ease;
-  white-space: nowrap;
 }
-
 .btn-login:hover {
-  transform: scale(1.03);
+    transform: scale(1.03);
 }
 
-.profile-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 52px;
-  height: 52px;
-  background-color: #7ab8f5;
-  border-radius: 50%;
-  flex-shrink: 0;
-}
-
-.profile-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  flex-shrink: 0;
-  overflow: hidden;
+.profile-icon a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background-color: #7ab8f5;
+    border-radius: 50%;
+    text-decoration: none;
 }
 
 .profile-icon img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
+    width: 50px;
+    height: 50px;
 }
 
 .hero {
@@ -345,6 +334,12 @@ main > section:not(.hero) {
   font-weight: 700;
   white-space: nowrap;
   box-shadow: 0 4px 12px rgba(13, 91, 192, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-cta:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 16px rgba(13, 91, 192, 0.3);
 }
 
 footer {
@@ -362,7 +357,7 @@ footer p {
   font-weight: 600;
 }
 
-/* ---------------- RESPONSIF ---------------- */
+/* responsif */
 @media (max-width: 900px) {
   header {
     flex-wrap: wrap;
@@ -414,4 +409,9 @@ footer p {
     flex-direction: column;
     align-items: flex-start;
   }
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
 }
