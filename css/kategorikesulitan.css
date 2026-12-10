@@ -25,6 +25,7 @@ header {
     justify-content: space-between;
     padding: 25px 50px;
     gap: 20px;
+    background: white;
 }
 /* Variabel warna */
 :root {
