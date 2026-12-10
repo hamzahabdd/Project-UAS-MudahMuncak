@@ -120,8 +120,13 @@ header {
   height: 28px;
 }
 
+.page {
+  min-height: 100vh;
+  padding: 24px clamp(16px, 4vw, 48px) 40px;
+  background: linear-gradient(180deg, var(--biru-pucat) 0%, #dcecff 45%, var(--biru-langit) 100%);
+}
+
 .filters {
-  width: 100%;
   display: flex;
   justify-content: center;
   gap: clamp(24px, 6vw, 56px);
@@ -136,25 +141,20 @@ header {
   text-decoration: none;
 }
 
-.filter input {
-  position: absolute;
-  opacity: 0;
-  pointer-events: none;
-}
-
 .filter-btn {
   width: 82px;
   height: 82px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  display: grid;
+  place-items: center;
   border-radius: 50%;
   cursor: pointer;
+  
   background: #fff;
   color: var(--biru-tua);
   box-shadow: 0 3px 8px rgba(0, 0, 0, .15);
   transition: transform .15s, color .2s, box-shadow .2s;
 }
+
 
 .filter-btn svg,
 .filter-btn img {
