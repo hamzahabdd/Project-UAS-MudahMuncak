@@ -175,3 +175,8 @@ header {
     border-radius: 50%;
     background-color: #0b5cb5;
 }
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
+}
