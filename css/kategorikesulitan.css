@@ -313,15 +313,6 @@ body {
   cursor: inherit;
 }
 
-
-.footer {
-  margin-top: 48px;
-  text-align: center;
-  font-size: 12px;
-  color: var(--biru-tua);
-}
-
-
 @media (max-width: 760px) {
   .level-grid { gap: 14px; }
 }
