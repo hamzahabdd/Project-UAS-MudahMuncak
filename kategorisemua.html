@@ -10,49 +10,46 @@
   <link rel="stylesheet" href="css/kategorisemua.css">
 </head>
 
-
-
 <body>
-      <header>
-      <a href="beranda.html" class="logo-container">
-        <img src="Asset/logomudahmuncak.png" alt="Logo Mudah Muncak">
-      </a>
+  <header>
+    <a href="beranda.html" class="logo-container">
+      <img src="Asset/logomudahmuncak.png" alt="Logo Mudah Muncak">
+    </a>
 
-      <nav class= "navbar-pill">
-        <ul>
-          <li><a href="beranda.html">Home</a></li>
-          <li><a href="kategorisemua.html" class="active">Katalog</a></li>
-          <li><a href="kontak.html">Kontak</a></li>
-        </ul>
+    <nav class="navbar-pill">
+      <ul>
+        <li><a href="beranda.html">Home</a></li>
+        <li><a href="kategorisemua.html" class="active">Katalog</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
       <a href="login.html" class="btn-login">Log In</a>
-      </nav>
+    </nav>
 
-      <a href="profile.html" class="profile-icon">
-        <img src="Asset/profile.png" alt="Profil">
-      </a>
-    </header>
-    
- <div class="page">
+    <a href="profile.html" class="profile-icon">
+      <img src="Asset/profile.png" alt="Profil">
+    </a>
+  </header>
+
+  <div class="page">
     <main>
-     <nav class="filters" aria-label="Filter Katalog">
-     <a href="kategorisemua.html" class="filter">
-         <a href="kategorisemua.html" class="filter">
+      <nav class="filters" aria-label="Filter Katalog">
+        <a href="kategorisemua.html" class="filter" aria-current="page">
           <span class="filter-btn">
-            <img src="img/icon-semua.png" alt="">
+            <img src="Asset/semuap.png" alt="">
           </span>
           <span class="filter-label">Semua</span>
         </a>
 
-        <a href="kategoriwilayah.html" class="filter" aria-current="page">
+        <a href="kategoriwilayah.html" class="filter">
           <span class="filter-btn">
-            <img src="img/icon-wilayah.png" alt="">
+            <img src="Asset/lokasib.png" alt="">
           </span>
           <span class="filter-label">Wilayah</span>
         </a>
 
         <a href="kategorikesulitan.html" class="filter">
           <span class="filter-btn">
-            <img src="img/icon-kesulitan.png" alt="">
+            <img src="Asset/kesulitanb.png" alt="">
           </span>
           <span class="filter-label">Kesulitan</span>
         </a>
@@ -61,7 +58,7 @@
       <section id="semua" class="grid" aria-labelledby="semua-heading">
 
         <a href="detail-gunung.html" class="card">
-          <div class="card-img" style="background-image:url('img/kerinci.jpg');"></div>
+          <div class="card-img" style="background-image:url('Asset/gunungkerinci.jpg');"></div>
           <div class="card-info">
             <h3>Gunung <span class="dark">Kerinci</span></h3>
             <p class="lokasi">Jambi, Solok Selatan, Sumatera Barat</p>
@@ -70,7 +67,7 @@
         </a>
 
         <a href="detail-gunung.html" class="card">
-          <div class="card-img" style="background-image:url('img/bromo.jpg');"></div>
+          <div class="card-img" style="background-image:url('Asset/gunungbromo.jpg');"></div>
           <div class="card-info">
             <h3>Bromo</h3>
             <p class="lokasi">Tengger Semeru, Jawa Timur</p>
@@ -79,7 +76,7 @@
         </a>
 
         <a href="detail-gunung.html" class="card">
-          <div class="card-img" style="background-image:url('img/kelam.jpg');"></div>
+          <div class="card-img" style="background-image:url('Asset/gunungkelam.jpg');"></div>
           <div class="card-info">
             <h3>Gunung <span class="dark">Kelam</span></h3>
             <p class="lokasi">Sintang, Kalimantan Barat</p>
@@ -88,7 +85,7 @@
         </a>
 
         <a href="detail-gunung.html" class="card">
-          <div class="card-img" style="background-image:url('img/lokon.jpg');"></div>
+          <div class="card-img" style="background-image:url('Asset/gununglokon.jpg');"></div>
           <div class="card-info">
             <h3>Gunung <span class="dark">Lokon</span></h3>
             <p class="lokasi">Tomohon, Sulawesi Utara</p>
@@ -97,7 +94,7 @@
         </a>
 
         <a href="detail-gunung.html" class="card">
-          <div class="card-img" style="background-image:url('img/jayawijaya.jpg');"></div>
+          <div class="card-img" style="background-image:url('Asset/gunungjayawijaya.jpg');"></div>
           <div class="card-info">
             <h3>Jaya <span class="dark">Wijaya</span></h3>
             <p class="lokasi">Mimika, Papua Tengah</p>
@@ -106,7 +103,7 @@
         </a>
 
         <a href="detail-gunung.html" class="card">
-          <div class="card-img" style="background-image:url('img/merapi.jpg');"></div>
+          <div class="card-img" style="background-image:url('Asset/gunungmerapi.jpg');"></div>
           <div class="card-info">
             <h3>Gunung <span class="dark">Merapi</span></h3>
             <p class="lokasi">Yogyakarta, Jawa Tengah</p>
@@ -114,9 +111,17 @@
           </div>
         </a>
 
+        <a href="GunungTerpilihDesk.html" class="card">
+          <div class="card-img" style="background-image:url('Asset/GunungGede1.jpg');"></div>
+          <div class="card-info">
+            <h3>Gunung <span class="dark">Gede</span></h3>
+            <p class="lokasi">Sukabumi, Jawa Barat</p>
+            <div class="meta"><span>2.958 mdpl</span><span>7-10 KM</span></div>
+          </div>
+        </a>
+
       </section>
     </main>
-
   </div>
 </body>
 </html>

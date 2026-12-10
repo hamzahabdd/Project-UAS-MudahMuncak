@@ -1,27 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
-}
-
-body {
-    min-height: 100vh;
-    background: linear-gradient(180deg, #ffffff 0%, #ffffff 42%, #cbe6ff 85%, #add7ff 100%);
-    color: #1e1e1e;
-    overflow-x: hidden;
-}
-
-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 25px 50px;
-    gap: 20px;
-    
-}:root {
+:root {
   --biru-tua: #0d5bc0;
   --biru-sedang: #4a90e2;
   --biru-muda: #5aa6ee;
@@ -30,12 +9,30 @@ header {
   --teks-kecil: #8bb6e8;
 }
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  overflow-y: scroll;
+}
 
 body {
-  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
   background: #e9eef5;
   color: var(--biru-tua);
+  overflow-x: hidden;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 50px;
+  gap: 20px;
 }
 
 .page {
@@ -44,89 +41,87 @@ body {
   background: linear-gradient(180deg, var(--biru-pucat) 0%, #dcecff 45%, var(--biru-langit) 100%);
 }
 
-/* NAVBAR */
 .logo-container a {
-    display: flex;
-    align-items: center;
-    text-decoration: none;
-    gap: 10px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 10px;
 }
 
 .logo-container img {
-    height: 70px;
-    width: auto;
+  height: 70px;
+  width: auto;
 }
 
 .navbar-pill {
-    flex: 1;
-    max-width: 1100px;
-    background: linear-gradient(90deg, #0652a8 0%, #3d8ce0 65%, #90c4f8 100%);
-    border-radius: 50px;
-    padding: 8px 12px 8px 35px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    box-shadow: 0 4px 12px rgba(6, 82, 168, 0.15);
+  flex: 1;
+  max-width: 1100px;
+  background: linear-gradient(90deg, #0652a8 0%, #3d8ce0 65%, #90c4f8 100%);
+  border-radius: 50px;
+  padding: 8px 12px 8px 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(6, 82, 168, 0.15);
 }
 
 .navbar-pill ul {
-    list-style: none;
-    display: flex;
-    align-items: center;
-    gap: 25px;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 25px;
 }
 
 .navbar-pill ul li a {
-    text-decoration: none;
-    color: #ffffff;
-    font-weight: 600;
-    font-size: 15px;
-    padding: 6px 20px;
-    border-radius: 25px;
-    transition: background-color 0.3s ease;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 6px 20px;
+  border-radius: 25px;
+  transition: background-color 0.3s ease;
 }
 
 .navbar-pill ul li a.active,
 .navbar-pill ul li a:hover {
-    background-color: rgba(255, 255, 255, 0.35);
+  background-color: rgba(255, 255, 255, 0.35);
 }
 
 .btn-login {
-    background-color: #ffffff;
-    color: #0652a8;
-    border: none;
-    padding: 8px 32px;
-    border-radius: 25px;
-    font-weight: 700;
-    font-size: 14px;
-    cursor: pointer;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-    transition: transform 0.2s ease;
+  background-color: #ffffff;
+  color: #0652a8;
+  border: none;
+  padding: 8px 32px;
+  border-radius: 25px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
 }
 
 .btn-login:hover {
-    transform: scale(1.03);
+  transform: scale(1.03);
 }
 
 .profile-icon a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 52px;
-    height: 52px;
-    background-color: #7ab8f5;
-    border-radius: 50%;
-    text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  background-color: #7ab8f5;
+  border-radius: 50%;
+  text-decoration: none;
 }
 
 .profile-icon img {
-    width: 28px;
-    height: 28px;
+  width: 28px;
+  height: 28px;
 }
 
-
-
 .filters {
+  width: 100%;
   display: flex;
   justify-content: center;
   gap: clamp(24px, 6vw, 56px);
@@ -138,15 +133,21 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 12px;
+  text-decoration: none;
 }
 
-.filter input { position: absolute; opacity: 0; pointer-events: none; }
+.filter input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
 
 .filter-btn {
   width: 82px;
   height: 82px;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border-radius: 50%;
   cursor: pointer;
   background: #fff;
@@ -155,16 +156,30 @@ body {
   transition: transform .15s, color .2s, box-shadow .2s;
 }
 
-.filter-btn svg { width: 38px; height: 38px; }
-.filter-btn:hover { transform: translateY(-2px); }
+.filter-btn svg,
+.filter-btn img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  display: block;
+}
 
+.filter-btn:hover {
+  transform: translateY(-2px);
+}
+
+.filter[aria-current="page"] .filter-btn,
 .filter input:checked + .filter-btn {
   background: linear-gradient(180deg, #1565c8 0%, #4a90e2 55%, #8cc4f5 100%);
   color: #fff;
   box-shadow: 0 5px 12px rgba(13, 91, 192, .4);
 }
-.filter input:checked + .filter-btn svg [fill="#fff"] { fill: var(--biru-sedang); }
 
+.filter input:checked + .filter-btn svg [fill="#fff"] {
+  fill: var(--biru-sedang);
+}
+
+.filter:focus-visible .filter-btn,
 .filter input:focus-visible + .filter-btn {
   outline: 3px solid var(--biru-tua);
   outline-offset: 3px;
@@ -176,7 +191,6 @@ body {
   color: var(--biru-tua);
 }
 
-/* Katalognya */
 .grid {
   max-width: 700px;
   margin: 0 auto;
@@ -194,7 +208,6 @@ body {
   transition: transform .25s ease, box-shadow .25s ease;
 }
 
-/* hover, box membesar sedikit */
 .card:hover,
 .card:focus-visible {
   transform: scale(1.06);
@@ -213,7 +226,6 @@ body {
   overflow: hidden;
 }
 
-/* hover,gambar jd gelap */
 .card-img::after {
   content: "";
   position: absolute;
@@ -221,12 +233,15 @@ body {
   background: rgba(0, 0, 0, 0);
   transition: background .25s ease;
 }
+
 .card:hover .card-img::after,
 .card:focus-visible .card-img::after {
   background: rgba(0, 0, 0, .25);
 }
 
-.card-info { padding: 10px 14px 12px; }
+.card-info {
+  padding: 10px 14px 12px;
+}
 
 .card-info h3 {
   font-size: 18px;
@@ -234,7 +249,10 @@ body {
   line-height: 1.25;
   color: var(--biru-muda);
 }
-.card-info h3 .dark { color: var(--biru-tua); }
+
+.card-info h3 .dark {
+  color: var(--biru-tua);
+}
 
 .lokasi {
   margin-top: 1px;
@@ -252,7 +270,6 @@ body {
   color: var(--biru-muda);
 }
 
-/* biar responsif */
 @media (max-width: 520px) {
   .header { flex-wrap: wrap; }
   .brand { order: 1; }
@@ -265,7 +282,6 @@ body {
   * { transition: none !important; }
 }
 
-/* katalogny responsif*/
 @media (max-width: 760px) {
   .grid { grid-template-columns: repeat(2, 1fr); max-width: 480px; }
   .card-info h3 { font-size: 16px; }
