@@ -259,6 +259,7 @@ article header {
   background-color: var(--biru-tua);
   border-radius: 14px 14px 0 0;
 }
+
 article p {
   position: relative;
   z-index: 2;
