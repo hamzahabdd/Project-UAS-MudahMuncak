@@ -121,6 +121,7 @@ header {
   --biru-pucat: #eef5ff;
   --biru-langit: #9fd3ff;
   --teks-kecil: #8bb6e8;
+  --putih: #ffffff;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -268,13 +269,6 @@ ul { list-style: none; }
 .img-kalimantan { background-image: url("../img/kalimantan.jpg"); }
 .img-sulawesi   { background-image: url("../img/sulawesi.jpg"); }
 .img-papua      { background-image: url("../img/papua.jpg"); }
-
-.footer {
-  margin-top: 48px;
-  text-align: center;
-  color: var(--teks-kecil);
-  font-size: 12px;
-}
 
 /* biar responsif */
 @media (max-width: 760px) {
