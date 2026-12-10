@@ -345,6 +345,12 @@ main > section:not(.hero) {
   font-weight: 700;
   white-space: nowrap;
   box-shadow: 0 4px 12px rgba(13, 91, 192, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-cta:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 16px rgba(13, 91, 192, 0.3);
 }
 
 footer {
@@ -362,7 +368,7 @@ footer p {
   font-weight: 600;
 }
 
-/* ---------------- RESPONSIF ---------------- */
+/* responsif */
 @media (max-width: 900px) {
   header {
     flex-wrap: wrap;
