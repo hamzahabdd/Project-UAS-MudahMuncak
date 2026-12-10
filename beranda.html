@@ -3,39 +3,106 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Beranda - Informasi Gunung Indonesia</title>
+  <title>Beranda - MudahMuncak</title>
+  <link rel="stylesheet" href="css/beranda.css" />
 </head>
 <body>
+
   <header>
-    <nav aria-label="Navigasi Utama">
+    <a href="beranda.html" class="logo-container">
+      <img src="Asset/logomudahmuncak.png" alt="Logo Mudah Muncak" />
+    </a>
+
+    <nav class="navbar-pill" aria-label="Navigasi Utama">
       <ul>
-        <li><a href="index.html" aria-current="page">Home</a></li>
-        <li><a href="profile.html">Profile</a></li>
+        <li><a href="beranda.html" class="active">Home</a></li>
         <li><a href="kategorisemua.html">Katalog</a></li>
         <li><a href="kontak.html">Kontak</a></li>
       </ul>
+      <a href="login.html" class="btn-login">Log In</a>
     </nav>
 
-    <div aria-label="Akses Akun">
-      <a href="login.html">Sign up</a>
-      <a href="login.html">Log in</a>
-    </div>
+    <a href="profile.html" class="profile-icon">
+      <img src="Asset/profile.png" alt="Profil" />
+    </a>
   </header>
 
   <main>
-    <section aria-labelledby="hero-heading">
-      <h1 id="hero-heading">Taklukkan Ketinggian Temukan Kedamaian</h1>
+    <section class="hero">
+      <h1>Taklukkan Ketinggian<br />Temukan Kedamaian</h1>
+      <p>Jadikan petualanganmu lebih mudah bersama MudahMuncak</p>
+      <img src="Asset/gunung-hero.png" alt="Icon gunung besar" aria-hidden="true" class="hero-mountain"/>
+    </section>
+
+    <section class="card-box intro-card">
+      <h2>Mulai Petualanganmu</h2>
       <p>
-        Dapatkan informasi akurat mengenai jalur pendakian, panduan dan tips dari gunung-gunung yang ada di Indonesia
+        Dapatkan informasi akurat mengenai jalur pendakian, panduan dan tips dari
+        gunung-gunung yang ada di Indonesia
       </p>
+    </section>
+    
+    <section class="features-section">
+      <h2>Dapatkan informasi akurat mengenai</h2>
+      <ul class="features-list">
+        <li>
+          <img src="Asset/icon-ketinggian.png" alt="Ketinggian Gunung" />
+          Ketinggian Gunung
+        </li>
+        <li>
+          <img src="Asset/icon-lokasi.png" alt="Lokasi Gunung" />
+          Lokasi Gunung
+        </li>
+        <li>
+          <img src="Asset/icon-rute.png" alt="Rute Pendakian" />
+          Rute Pendakian
+        </li>
+        <li>
+          <img src="Asset/icon-tips.png" alt="Tips Untuk Pemula" />
+          Tips Untuk Pemula
+        </li>
+      </ul>
+    </section>
+
+    <section class="popular-box">
+      <h2>Lihat Gunung Terpopuler</h2>
+
+      <div class="mountain-grid">
+        <article class="mountain-card">
+          <img src="Asset/bromo.jpg" alt="Gunung Bromo" />
+          <h3>Bromo</h3>
+          <p class="mountain-loc">Tengger Semeru, Jawa Timur</p>
+          <p class="mountain-meta"><span>2.329 mdpl</span> <span>1.5-2 KM</span></p>
+        </article>
+
+        <article class="mountain-card">
+          <img src="Asset/jaya-wijaya.jpg" alt="Gunung Jaya Wijaya" />
+          <h3>Jaya Wijaya</h3>
+          <p class="mountain-loc">Mimika, Papua Tengah</p>
+          <p class="mountain-meta"><span>4.884 mdpl</span> <span>15-25 KM</span></p>
+        </article>
+
+        <article class="mountain-card">
+          <img src="Asset/merapi.jpg" alt="Gunung Merapi" />
+          <h3>Merapi</h3>
+          <p class="mountain-loc">Yogyakarta, Jawa Tengah</p>
+          <p class="mountain-meta"><span>2.968 mdpl</span> <span>6-7 KM</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card-box cta-card">
       <p>
-        <a href="katalog.html">Mulai petualanganmu!</a>
+        Daftarkan akunmu dan raih penghargaan<br />
+        dari setiap gunung yang kamu daki
       </p>
+      <a href="login.html" class="btn-cta">login sekarang</a>
     </section>
   </main>
 
   <footer>
-    <p><small>&copy; 2026 [Nama Website]. Semua Hak Cipta Dilindungi.</small></p>
+    <p><small>&copy; 2026 [MudahMuncak]. Semua Hak Cipta Dilindungi.</small></p>
   </footer>
+
 </body>
 </html>
