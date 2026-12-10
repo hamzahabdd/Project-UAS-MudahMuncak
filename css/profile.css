@@ -158,3 +158,30 @@ main {
   margin: 20px auto 60px;
   padding: 0 50px;
 }
+
+aside {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+aside > img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background-color: var(--biru-langit);
+  object-fit: cover;
+}
+
+aside .badge {
+  display: inline-block;
+  margin: 0 0 6px;
+  padding: 4px 20px;
+  border: 1px solid var(--biru-sedang);
+  border-radius: 20px;
+  background-color: var(--biru-pucat);
+  color: var(--biru-tua);
+  font-size: 13px;
+  font-weight: 600;
+}
