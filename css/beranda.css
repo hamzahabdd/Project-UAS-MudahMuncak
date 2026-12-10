@@ -390,3 +390,8 @@ footer p {
     align-items: flex-start;
   }
 }
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
+}
