@@ -253,7 +253,6 @@ article img {
 
 
 article header {
-  position: relative;
   z-index: 2;
   display: block;
   margin-top: -22px; 
@@ -275,6 +274,7 @@ article p {
 
 article time {
   position: absolute;
+  z-index: 3;
   top: 18px;
   right: 18px;
   padding: 2px 12px;
