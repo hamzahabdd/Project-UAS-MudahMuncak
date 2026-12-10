@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+/* Navbar */
 * {
   box-sizing: border-box;
 }
@@ -24,6 +26,7 @@ header {
     padding: 25px 50px;
     gap: 20px;
 }
+/* Variabel warna */
 :root {
   --biru-tua: #0d5bc0;
   --biru-sedang: #4a90e2;
@@ -31,6 +34,9 @@ header {
   --biru-pucat: #eef5ff;
   --biru-langit: #9fd3ff;
   --teks-kecil: #8bb6e8;
+  --putih: #ffffff;
+  --teks-gelap: #111827;
+  --abu-border: #d1d5db;
 }
 .logo-container a {
     display: flex;
@@ -46,7 +52,7 @@ header {
 .navbar-pill {
     flex: 1;
     max-width: 1100px;
-    background: linear-gradient(90deg, #0652a8 0%, #3d8ce0 65%, #90c4f8 100%);
+    background: linear-gradient(90deg, var(--biru-tua) 0%, var(--biru-sedang) 65%, var(--biru-muda) 100%);
     border-radius: 50px;
     padding: 8px 12px 8px 35px;
     display: flex;
@@ -81,7 +87,7 @@ header {
 .btn-login {
   display: inline-block;
   background-color: #ffffff;
-  color: #0652a8;
+  color: var(--biru-tua);
   padding: 8px 32px;
   border-radius: 25px;
   font-size: 14px;
@@ -92,4 +98,63 @@ header {
 }
 .btn-login:hover {
     transform: scale(1.03);
+}
+
+.profile-icon a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background-color: #7ab8f5;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+.profile-icon img {
+    width: 50px;
+    height: 50px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: var(--teks-gelap);
+  background-color: var(--putih);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 50px;
+  gap: 20px;
+}
+
+a.logo-container {
+  display: flex;
+  align-items: center;
+}
+a.logo-container img {
+  height: 70px;
+  width: auto;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1100px;
+  margin: 20px auto 60px;
+  padding: 0 50px;
 }
