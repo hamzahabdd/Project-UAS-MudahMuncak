@@ -272,10 +272,18 @@ main > section:not(.hero) {
 }
 
 .mountain-card {
+  position: relative;
   background-color: var(--putih);
   border-radius: 18px;
   overflow: hidden;
   box-shadow: 0 6px 16px rgba(13, 91, 192, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mountain-card:hover {
+  transform: scale(1.04);
+  box-shadow: 0 12px 24px rgba(13, 91, 192, 0.22);
+  z-index: 2;
 }
 
 .mountain-card img {
@@ -284,6 +292,11 @@ main > section:not(.hero) {
   object-fit: cover;
   display: block;
   background-color: #dcecff;
+  transition: filter 0.25s ease;
+}
+
+.mountain-card:hover img {
+  filter: brightness(0.88);
 }
 
 .mountain-card h3 {
