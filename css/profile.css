@@ -150,6 +150,7 @@ a.logo-container img {
   height: 70px;
   width: auto;
 }
+/*profile*/
 
 main {
   flex: 1;
@@ -224,6 +225,7 @@ section h2 {
   border-bottom: 3px solid var(--biru-tua);
 }
 
+/* Kartu riwayat*/
 .daftar-kartu {
   display: flex;
   flex-wrap: wrap;
@@ -293,5 +295,20 @@ article p {
   margin: 0;
   padding: 0 12px 10px;
   font-size: 13px;
+  font-weight: 600;
+}
+
+/* Footer */
+footer {
+  margin-top: 60px;
+  padding: 32px 20px;
+  text-align: center;
+  color: #ffffff;
+  background: linear-gradient(180deg, var(--biru-langit) 0%, var(--biru-tua) 100%);
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+}
+footer p {
+  margin: 0;
   font-weight: 600;
 }
