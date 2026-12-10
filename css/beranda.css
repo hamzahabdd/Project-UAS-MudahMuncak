@@ -176,7 +176,7 @@ header {
 .hero-mountain {
   position: absolute;
   right: 0%;
-  bottom: -50%;
+  bottom: -20%;
   height: 115%;       
   max-height: none;  
   max-width: 65%;
@@ -193,21 +193,21 @@ main {
 main > section:not(.hero) {
   max-width: 1200px;
   margin: 34px auto;
-  padding: 0 50px;
+  padding: 23px 50px;
 }
 
 .card-box {
   background-color: var(--putih);
   border-radius: 18px;
   box-shadow: 0 6px 20px rgba(13, 91, 192, 0.08);
-  padding: 28px 34px;
+  padding: 32px 34px;
 }
 
 .intro-card h2 {
   font-size: 22px;
   font-weight: 700;
   color: var(--biru-tua);
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .intro-card p {
@@ -249,4 +249,156 @@ main > section:not(.hero) {
   object-fit: contain;
   flex-shrink: 0;
   display: block;
+}
+/*gunung populer*/
+.popular-box {
+  background: linear-gradient(180deg, #4b91e2 0%, #83bef3 58%, #cde6fc 100%);
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 8px 24px rgba(13, 91, 192, 0.14);
+}
+
+.popular-box h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--putih);
+  margin-bottom: 22px;
+}
+
+.mountain-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.mountain-card {
+  background-color: var(--putih);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(13, 91, 192, 0.12);
+}
+
+.mountain-card img {
+  width: 100%;
+  height: 195px;
+  object-fit: cover;
+  display: block;
+  background-color: #dcecff;
+}
+
+.mountain-card h3 {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--biru-tua);
+  padding: 16px 18px 4px;
+}
+
+.mountain-loc {
+  font-size: 13px;
+  color: var(--teks-kecil);
+  padding: 0 18px 12px;
+}
+
+.mountain-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--biru-sedang);
+  padding: 0 18px 16px;
+}
+
+.cta-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.cta-card p {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--biru-tua);
+  line-height: 1.35;
+}
+
+.btn-cta {
+  display: inline-block;
+  background: linear-gradient(90deg, var(--biru-tua), var(--biru-sedang));
+  color: var(--putih);
+  padding: 12px 32px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(13, 91, 192, 0.2);
+}
+
+footer {
+  margin-top: 48px;
+  padding: 26px 20px;
+  text-align: center;
+  color: var(--putih);
+  background: linear-gradient(180deg, var(--biru-langit) 0%, var(--biru-tua) 100%);
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+}
+
+footer p {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ---------------- RESPONSIF ---------------- */
+@media (max-width: 900px) {
+  header {
+    flex-wrap: wrap;
+    padding: 20px 24px;
+  }
+
+  main > section:not(.hero),
+  .hero {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .features-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mountain-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar-pill {
+    flex-wrap: wrap;
+    border-radius: 24px;
+    padding: 12px 16px;
+    gap: 12px;
+  }
+
+  .navbar-pill ul {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .hero-mountain {
+    height: 50%;
+    opacity: 0.35;
+  }
+
+  .features-list {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
