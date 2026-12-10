@@ -108,6 +108,7 @@ header {
   --biru-pucat: #eef5ff;
   --biru-langit: #9fd3ff;
   --teks-kecil: #8bb6e8;
+  --putih: #ffffff;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -256,11 +257,19 @@ ul { list-style: none; }
 .img-sulawesi   { background-image: url("../img/sulawesi.jpg"); }
 .img-papua      { background-image: url("../img/papua.jpg"); }
 
-.footer {
+footer {
   margin-top: 48px;
+  padding: 26px 20px;
   text-align: center;
-  color: var(--teks-kecil);
-  font-size: 12px;
+  color: var(--putih);
+  background: linear-gradient(180deg, var(--biru-langit) 0%, var(--biru-tua) 100%);
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+}
+
+footer p {
+  font-size: 14px;
+  font-weight: 600;
 }
 
 /* biar responsif */
